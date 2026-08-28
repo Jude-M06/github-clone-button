@@ -1,0 +1,16 @@
+body {
+  width: 200px;
+  padding: 12px;
+  font-family: -apple-system, sans-serif;
+  font-size: 13px;
+}
+
+label {
+  display: block;
+  margin: 6px 0;
+}
+
+#status {
+  color: #2ea44f;
+  font-size: 12px;
+}

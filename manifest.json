@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub One-Click Clone",
+  "version": "0.1.0",
+  "description": "Adds a one-click Clone button to GitHub repo pages that opens the repo directly in VS Code or GitHub Desktop.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*"],
+      "js": ["scripts/content.js"],
+      "css": ["styles/button.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

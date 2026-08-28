@@ -1,0 +1,37 @@
+.gh-clone-btn {
+  margin-right: 8px;
+  padding: 5px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid #2ea44f;
+  background-color: #2ea44f;
+  color: white;
+  cursor: pointer;
+}
+
+.gh-clone-btn:hover {
+  background-color: #2c974b;
+}
+
+.gh-clone-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #24292f;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  z-index: 9999;
+  max-width: 280px;
+}
+
+.gh-clone-toast button {
+  margin-left: 6px;
+  color: #58a6ff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+}
